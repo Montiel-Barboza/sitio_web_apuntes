@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+
+    </header>
+    <main>
+        <p>
+            Vim o vi comandos
+
+            vim o vi y el nombre del archivo y abre.
+
+            Salir: Esc : q Enter; (Escape + : +letra “q” + tecla enter);
+            En mi caso sin presionar Esc funciona igual con solo “: q Enter”.
+
+            Modificaste algo, pero querés salir sin guardar nada: “: q !”
+
+            Para guardar los cambios “: w enter”
+            Para guardar y salir “: w q” o, “ZZ” (mayúsculas, guarda y sale)
+
+            Volver a la terminal sin cerrar la edición: “Ctrl + z” pone el editor en segundo plano, Usas la terminal y
+            para volver al editor usas comando “fg”
+
+            Ejecutar un solo comando de la terminal dentro del editor: “: ! <comando>” el primer enter muestra el
+                resultado del comando, el segundo enter vuelve al editor.
+
+                Lección 2: MODOS
+                NORMAL: entra por defecto en éste modo, o presionando Esc (vas a presionar Esc muchas veces). Como el
+                Esc está en la punta del teclado, muchos (cuando se acostumbran a escribir muy rápido) cambian la
+                configuración y ponen el Esc en el lugar del Bloc Mayus; o configuran presionar “jk” seguidos como Esc.
+                h: mueve a la izquierda;
+                o: abre una linea nueva;
+
+                INSERTAR: para entrar en éste modo presionar “i” desde el modo normal.
+
+                Lección 3: LAS FLECHAS
+                Las flechas funcionan, pero también cuando te acostumbras a escribir rápido usas las letras:
+                | h | | j | | k | | l |
+                |derecha| |abajo| |arriba| |izquierda|
+
+                Lección 4: ENTRAR A ESCRIBIR
+                i a A I o O
+                i: escribe antes del cursor;
+                a: escribe después del cursor;
+                A: lleva al final de la linea;
+                I: lleva al principio de la linea;
+                o: abre una linea nueva debajo;
+                O: abre una linea nueva arriba;
+
+                Lección 5: MOVERTE DE VERDAD
+                w b e 0 ^ $ f t
+                w: salta a la siguiente palabra;
+                b: salta a la palabra anterior;
+                e: salta al final de la palabra;
+                W: salta al siguiente espacio;
+                0: (cero) para ir al principio de la linea (con espacios y todo);
+                ^: salta a la primera letra de la linea;
+                $: salta a la ultima letra de la linea;
+                f: (find) + una letra, salta a la siguiente vez que aparece ésa letra en la linea.
+                F: lo mismo pero hacia atrás.
+        </p>
+    </main>
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
